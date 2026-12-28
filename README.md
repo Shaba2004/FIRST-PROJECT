@@ -4,4 +4,4 @@ this is my first python project using git and github
 
 ## features 
 
-- addition of two numberss
+- addition of two numbers
